@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Projekti Gjanica | Pastrim & Energji e Gjelbër</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+    --green: #2e7d32;
+    --lightgreen: #66bb6a;
+    --blue: #0277bd;
+    --earth: #5d4037;
+    --bg: #f1f8f4;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: var(--bg);
+    color: #333;
+    scroll-behavior: smooth;
+}
+
+header {
+    height: 100vh;
+    background: linear-gradient(rgba(0,50,0,0.6), rgba(0,0,0,0.6)),
+    url("gjanica-qender.jpg") center/cover no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+}
+
+header h1 {
+    font-size: 55px;
+    animation: fadeIn 2s ease-in-out;
+}
+
+header p {
+    margin-top: 20px;
+    font-size: 22px;
+}
+
+.btn {
+    margin-top: 35px;
+    padding: 15px 35px;
+    border-radius: 30px;
+    border: none;
+    background: var(--lightgreen);
+    color: white;
+    font-size: 18px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: var(--green);
+}
+
+section {
+    padding: 80px 10%;
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 50px;
+    font-size: 36px;
+    color: var(--green);
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 40px;
+}
+
+.card {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+    transition: 0.4s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.gallery img {
+    width: 100%;
+    border-radius: 15px;
+    transition: 0.4s;
+}
+
+.gallery img:hover {
+    transform: scale(1.05);
+}
+
+.nature-section {
+    background: linear-gradient(to right, #e8f5e9, #e3f2fd);
+}
+
+footer {
+    background: var(--earth);
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+@keyframes fadeIn {
+    from {opacity: 0;}
+    to {opacity: 1;}
+}
+
+@media(max-width:768px){
+    header h1{
+        font-size: 35px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div>
+        <h1>Projekti Gjanica</h1>
+        <p>Pastrimi i lumit & Prodhimi i energjisë së gjelbër</p>
+        <button class="btn" onclick="document.getElementById('about').scrollIntoView({behavior:'smooth'})">
+            Zbulo Projektin
+        </button>
+    </div>
+</header>
+
+<section id="about">
+    <h2>Problemi</h2>
+    <div class="grid">
+        <div class="card">
+            Lumi ndotet nga mbeturina plastike, materiale të ngurta dhe mbetje urbane që dëmtojnë mjedisin dhe jetën ujore.
+        </div>
+        <div class="card">
+            Qyteti përballet me mungesë të energjisë elektrike në raste emergjente.
+        </div>
+    </div>
+</section>
+
+<section class="nature-section">
+    <h2>Zgjidhja Jonë</h2>
+    <div class="grid">
+        <div class="card">
+            <h3>Linja e Parë – Rrjeta</h3>
+            Rrjeta ndalon mbeturinat e mëdha dhe lejon kalimin e ujit pjesërisht të pastër.
+        </div>
+        <div class="card">
+            <h3>Linja e Dytë – Diga</h3>
+            Diga pastron mbetjet e mbetura dhe prodhon energji elektrike të gjelbër.
+        </div>
+    </div>
+</section>
+
+<section>
+    <h2>Galeria</h2>
+    <div class="gallery">
+        <img src="gj3 (1).jpg" alt="Lumi Gjanica">
+        <img src="lumi-gjanica.jpg" alt="Ndotja e lumit">
+        <img src="6934c2f6-8ede-4135-8e11-ab532bcb6d68.jpg" alt="Maketi i Digës">
+        <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470" alt="Natyrë">
+        <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee" alt="Ujë i pastër">
+    </div>
+</section>
+
+<section class="nature-section">
+    <h2>Qëllimi</h2>
+    <div class="card">
+        Të krijojmë një sistem të qëndrueshëm që pastron lumin,
+        mbron biodiversitetin dhe prodhon energji të pastër për komunitetin.
+    </div>
+</section>
+
+<footer>
+    © 2026 Projekti për Pastrimin e Lumit Gjanica | Fier | Energji e Gjelbër
+</footer>
+
+</body>
+</html>
